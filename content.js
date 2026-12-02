@@ -44,3 +44,18 @@ dnd:{ru:{label:'AI-Arrow · 2024',desc:'Telegram-бот генерирует с�
 };
 projects.forEach(p=>{if(simpleProjects[p.id]){Object.assign(p.ru,simpleProjects[p.id].ru);Object.assign(p.en,simpleProjects[p.id].en)}});
 
+
+Object.assign(copy.ru, {
+  profileSummary: 'Создаю API и Telegram-сервисы на Python. В сборной Центрального университета по хакатонам. Две командные победы в прикладном ИИ.',
+  awardsTitle: 'Победные кейсы', projectsTitle: 'Проекты', otherAwards: 'Олимпиады и другие соревнования',
+  otherProjects: 'Другие проекты', workTitle: 'Проектный опыт', caseTitle: 'Победные кейсы',
+  rankLabel: '1-е место', productOne: 'Разработал и запустил AI-помощника в Telegram. Подключил модели и реализовал потоковый вывод: пользователь видит текст, пока ответ ещё генерируется.',
+  productTwo: 'Разработал логику подписок, платежей и реферальных приглашений для собственного Telegram-сервиса.'
+});
+Object.assign(copy.en, {
+  profileSummary: 'I build Python APIs and Telegram services. I compete with Central University’s hackathon team and have won two team competitions in applied AI.',
+  awardsTitle: 'Winning projects', projectsTitle: 'Projects', otherAwards: 'Olympiads and other competitions',
+  otherProjects: 'More projects', workTitle: 'Project experience', caseTitle: 'Winning projects',
+  rankLabel: '1st place', productOne: 'Built and deployed a Telegram AI assistant. Integrated language models and streamed responses so users can read an answer as it is generated.',
+  productTwo: 'Built subscriptions, payment flows and referral invitations for my own Telegram service.'
+});

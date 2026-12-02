@@ -8,47 +8,44 @@
 @media(max-width:370px){.hero{grid-template-columns:minmax(0,1fr) 94px;gap:0 18px}.portrait{width:94px;height:132px}.hero h1{font-size:30px}.role{font-size:10px}.header-inner{gap:12px}nav{gap:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
-/* Group content with light surfaces, clear edges, and compact typography. */
-:root{--line:#d8e1ee;--soft:#f1f5fc;--muted:#53627a}
-body:not(.cv-page){background:#f8fafd;font-size:14px}
-body:not(.cv-page) .hero{background:#fff;border:1px solid var(--line);border-radius:15px;padding:36px;margin-block:32px;grid-template-columns:minmax(0,1fr) 270px;gap:60px;box-shadow:0 3px 16px #253e6a04}
-.hero .role{display:inline-block;width:max-content;max-width:100%;background:#edf3ff;border:1px solid #dce7fc;border-radius:5px;padding:4px 9px;font-size:11px;line-height:1.6;margin-bottom:16px}
-.hero h1{font-size:48px;letter-spacing:-1.8px;line-height:1.12;margin-bottom:19px}
-.hero .intro{font-size:14px;line-height:1.75;max-width:470px;margin-bottom:16px}
-.hero .team-line{font-size:12px;line-height:1.75;max-width:440px;padding-left:12px;border-left:2px solid #a8c1ef}
-.hero .portrait{width:270px;height:346px;border-radius:9px;border:1px solid #d7deea}
-.hero-actions{margin-top:22px;gap:10px}.button{min-height:41px;padding:10px 14px;font-size:11px}.profile-github{font-size:11px;margin-top:16px}
-.section{padding-block:32px 38px;border-top:0}.section-heading{margin-bottom:22px;display:flex;align-items:baseline;justify-content:space-between;gap:20px}.section-heading h2,h2{font-size:25px;letter-spacing:-.6px}.section-heading>p{font-size:12px;margin:0;line-height:1.7}.section-heading:only-child{margin-bottom:22px}
-#project-grid{display:grid;gap:20px}
-.project,.project:first-child{padding:25px;background:#fff;border:1px solid var(--line);border-radius:12px;gap:32px;box-shadow:0 2px 10px #263d6003}
-.project-label{display:inline-block;background:#f0f5fe;padding:3px 7px;border-radius:4px;color:#335b9d;font-size:10px;margin:0 0 10px}
-.project h3,.extra-project h3{font-size:21px;line-height:1.3;margin:0 0 12px;letter-spacing:-.4px}
-.project-description{font-size:13px;line-height:1.75;margin-bottom:17px;max-width:510px}
-.contribution{font-size:12px;line-height:1.75;border-left:2px solid #b4caf1;padding-left:12px;margin:0}
-.contribution>strong{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.4px;color:#46658e;margin-bottom:5px}
-.contribution ul{margin:0;padding-left:15px}.contribution li{padding-left:1px;margin:3px 0}.contribution li::marker{color:#7b9dce}
-.project-stack{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0}
-.project-stack span{font-size:10px;line-height:1.5;background:#f0f3f8;border-radius:4px;padding:4px 7px;color:#4c5f79}
-.project-links{gap:8px;margin-top:14px;font-size:11px}
-.project-links a{display:inline-flex;align-items:center;padding:7px 10px;border:1px solid #cfddf1;background:#fff;border-radius:5px;text-decoration:none;min-height:33px;line-height:1.5}
-.project-links a:hover{background:#edf3ff;border-color:#9eb9e5}.private-code{font-size:10px;padding:5px 2px;color:#718097}
-.project-media{background:#f5f7fb;border:1px solid #e0e6f0;border-radius:9px;padding:10px;align-self:start;overflow:hidden}
-.project-media video{border-color:#d3dce9;border-radius:5px}.project-media img{border:1px solid #d9e2ef;border-radius:5px;padding:0}
-.project-media figcaption{font-size:10px;line-height:1.65;margin-top:9px}.video-description{margin-top:5px}.video-description summary{font-size:10px}
-.project-details{border-top:1px solid #e6ebf3;margin-top:15px;padding-top:7px}.project-details summary{font-size:11px;color:#47648d;line-height:1.7;padding:5px 0}
-.text-only .project-copy{max-width:780px}.text-only .contribution ul{max-width:700px}
-.more-projects,.other-awards,.education-details{background:#fff;border:1px solid var(--line);border-radius:8px;margin-top:16px;overflow:hidden}
-.more-projects>summary,.other-awards>summary,.education-details>summary{padding:14px 18px;background:#f0f4fb;font-size:12px;line-height:1.6;gap:12px}
-.more-projects>summary:hover,.other-awards>summary:hover,.education-details>summary:hover{background:#eaf0fa}
-.more-projects[open]>summary,.other-awards[open]>summary,.education-details[open]>summary{border-bottom:1px solid var(--line)}
-.extra-project{padding:23px;margin:0;max-width:none;border-top:1px solid #e1e7f0}.extra-project:first-child{border-top:0}.extra-project .contribution{max-width:760px}.extra-project .contribution strong{display:inline;text-transform:none;letter-spacing:0;font-size:12px}.extra-project .project-description{max-width:760px}
-#award-list{display:grid;gap:10px}.award{background:#fff;border:1px solid var(--line);border-radius:8px;padding:18px;gap:18px;grid-template-columns:48px minmax(0,1.5fr) minmax(130px,.8fr) 20px}
-.award:hover{border-color:#aabfdf;background:#fcfdff}.award-year{font-size:11px;color:#66758b}.award h3{font-size:14px;margin-bottom:4px}.award p{font-size:10px;line-height:1.7}.award-result{font-size:11px;line-height:1.5;background:#edf3ff;padding:6px 9px;border-radius:5px;width:max-content;max-width:100%;justify-self:start}.award-arrow{color:#6a85ac;font-size:18px}
-.other-awards .award{border:0;border-bottom:1px solid var(--line);border-radius:0}.other-awards .award:last-child{border-bottom:0}
-.skills-grid{gap:12px;grid-template-columns:1fr 1.2fr 1.2fr}.skills-grid>div{padding:18px;background:#fff;border:1px solid var(--line);border-radius:8px}.skills-grid h3{font-size:13px;margin-bottom:8px}.skills-grid p{font-size:12px;line-height:1.75}
-.certificate-grid{gap:0;padding:0}.certificate{padding:18px;border-right:1px solid var(--line);font-size:11px;line-height:1.7}.certificate:last-child{border-right:0}.certificate p{font-size:10px}
-.contact-section>p{font-size:12px;line-height:1.75;margin:10px 0 21px}.contact-links{gap:12px}.contact-links a{padding:16px 18px;background:#fff;border:1px solid var(--line);border-radius:8px;gap:6px;transition:border-color .15s,background .15s}.contact-links a:hover{border-color:#a0b9e3;background:#f2f6ff}.contact-links strong{font-size:13px}.contact-links span{font-size:10px}.contact-links a:hover strong{text-decoration:none}
-footer{padding-block:23px;font-size:10px}
-@media(max-width:900px){body:not(.cv-page) .hero{grid-template-columns:minmax(0,1fr) 235px;gap:32px;padding:28px}.hero .portrait{width:235px;height:315px}.hero h1{font-size:43px}.project,.project:first-child{gap:24px;padding:21px}.section-heading>p{max-width:310px}.award{gap:13px}.skills-grid>div{padding:15px}}
-@media(max-width:650px){:root{--pad:16px}body:not(.cv-page) .hero{grid-template-columns:minmax(0,1fr) 110px;gap:0 18px;padding:22px 20px;margin-block:22px 14px;border-radius:12px}.hero .role{font-size:9px;letter-spacing:0;padding:3px 6px;margin:0 0 12px;line-height:1.5}.hero h1{font-size:31px;line-height:1.15;letter-spacing:-1.3px;margin-bottom:19px}.hero .portrait{width:110px;height:146px;border-radius:7px}.hero .intro{font-size:12px;line-height:1.8;margin:7px 0 13px}.hero .team-line{font-size:11px;line-height:1.75;padding-left:10px}.hero-actions{margin-top:20px;gap:8px}.hero .button{font-size:10px;min-height:39px;padding:10px 12px}.profile-github{font-size:10px;margin-top:15px}.section{padding-block:25px 28px}.section-heading{display:block;margin-bottom:17px}.section-heading h2,h2{font-size:23px}.section-heading>p{font-size:11px;line-height:1.7;margin-top:6px;max-width:100%}#project-grid{gap:14px}.project,.project:first-child{padding:19px 17px;gap:19px;border-radius:10px}.project h3,.extra-project h3{font-size:20px;margin-bottom:11px}.project-label{font-size:9px;padding:3px 6px;margin-bottom:9px}.project-description{font-size:12px;line-height:1.75;margin-bottom:15px}.contribution{font-size:11px;line-height:1.75;padding-left:10px}.contribution>strong{font-size:9px;letter-spacing:.3px;margin-bottom:5px}.contribution ul{padding-left:13px}.contribution li{margin:5px 0}.project-stack{margin-top:13px;gap:5px}.project-stack span{font-size:9px;padding:3px 6px}.project-links{font-size:10px;gap:7px;margin-top:12px}.project-links a{padding:7px 9px;min-height:32px}.private-code{font-size:9px}.project-media{padding:8px;border-radius:7px}.project-media figcaption{font-size:9px}.project-details summary{font-size:10px}.project-details{margin-top:13px;padding-top:5px}.more-projects>summary,.other-awards>summary,.education-details>summary{font-size:11px;padding:13px 15px}.extra-project{padding:20px 17px}.extra-project .contribution{font-size:11px}.extra-project .contribution strong{font-size:11px}.award{grid-template-columns:32px minmax(0,1fr) 17px;gap:6px 10px;padding:16px 14px}.award h3{font-size:12px;line-height:1.5}.award-year{font-size:9px}.award p{font-size:9px;line-height:1.8}.award-result{grid-column:2;grid-row:2;font-size:10px;padding:5px 7px;margin-top:3px}.award-arrow{grid-column:3;grid-row:1/3;font-size:17px}.skills-grid{grid-template-columns:1fr;gap:9px}.skills-grid>div{padding:15px 17px}.skills-grid h3{font-size:12px;margin-bottom:5px}.skills-grid p{font-size:11px;line-height:1.75}.certificate-grid{grid-template-columns:1fr}.certificate{padding:16px;border-right:0;border-bottom:1px solid var(--line);font-size:11px}.certificate:last-child{border-bottom:0}.contact-section>p{font-size:11px;line-height:1.8;margin-bottom:18px}.contact-links{gap:9px}.contact-links a{padding:14px 16px}.contact-links strong{font-size:12px}.contact-links span{font-size:10px}footer{font-size:9px}}
-@media(max-width:370px){body:not(.cv-page) .hero{grid-template-columns:minmax(0,1fr) 88px;gap:0 14px;padding:19px 16px}.hero .portrait{width:88px;height:126px}.hero h1{font-size:26px}.hero .role{font-size:8px}.hero .button{font-size:9px;padding:9px 10px}}
+/* Blue ink, a photographic masthead and a two-column case spread. */
+:root {--accent:#2456aa;--ink:#172a44;--line:#c3cedb}
+.header-inner {height:60px}
+.identity {background:#152c4d;color:#fff}
+.identity-inner {display:grid;grid-template-columns:minmax(180px,30%) 1fr;gap:clamp(28px,6vw,80px);align-items:center}
+.identity-photo {margin:0;align-self:stretch;min-height:320px;position:relative}
+.identity-photo img {position:absolute;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.identity-copy {padding:clamp(30px,5vw,62px) 0}
+.profession {margin:0 0 12px;color:#bed6ff;font-size:clamp(14px,1.5vw,18px);font-weight:680}
+.identity h1 {color:white;font-size:clamp(40px,4.7vw,68px);letter-spacing:-.055em;line-height:1.04;margin:0}
+.summary {max-width:57ch;margin:18px 0 22px;line-height:1.55;color:#e3eaf5;font-size:16px}
+.identity-links {display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px;font-size:14px}
+.identity-links .button {background:#fff;color:#152c4d;border-radius:3px;font-size:14px}
+.identity-links a:hover {text-decoration:underline;text-underline-offset:4px}
+.section {padding-block:36px;border:0}
+.section + .section {border-top:1px solid var(--line)}
+.section-heading {margin-bottom:18px}
+#award-list {display:grid;grid-template-columns:1fr 1fr;border-block:1px solid var(--line)}
+.case {padding:20px 28px 20px 0}
+.case + .case {border-left:1px solid var(--line);padding-left:28px}
+.case-rank {color:#214e98;font-size:18px;font-weight:800;margin-bottom:9px}
+.case-rank span {font-weight:500;color:#53657c;font-size:.83em}
+.case h3 {font-size:20px;line-height:1.36;letter-spacing:-.03em;margin:0 0 7px}
+.case p {font-size:15px;line-height:1.6;margin:0;color:#37485f}
+.case>a {display:inline-block;color:var(--accent);font-size:14px;text-decoration:underline;text-underline-offset:4px;margin-top:10px}
+.project-label,.project-links,.project-details summary,.video-description summary,.project-media figcaption,.project-stack,.award-result,.award-year {font-size:13px}
+.project-description,.contribution,.award p,.skills-grid p,.extra-project .contribution {font-size:15px;line-height:1.62}
+.project-stack span+span::before {content:' · '}
+.contribution ul {margin:5px 0;padding-left:19px}
+.more-projects,.education-details,.other-awards {background:#f2f5fa;padding-inline:16px}
+.skills-grid,.contact-links {padding-block:10px}
+@media(prefers-reduced-motion:no-preference){.identity-copy{animation:appear .32s ease-out}@keyframes appear{from{opacity:.5;transform:translateY(5px)}}}
+@media(max-width:650px){
+ .identity-inner {grid-template-columns:83px minmax(0,1fr);gap:0 16px;padding-block:24px}
+ .identity-copy {display:contents}.identity-photo {grid-column:1;grid-row:1/3;min-height:107px}
+ .profession {grid-column:2;align-self:end;font-size:13px;line-height:1.45;margin:0 0 6px}
+ .identity h1 {grid-column:2;align-self:start;font-size:clamp(30px,7vw,41px)}
+ .summary,.identity-links {grid-column:1/-1}.summary {font-size:15px;margin:17px 0}
+ #award-list {grid-template-columns:1fr}.case,.case+.case {padding:15px 0;border-left:0}.case+.case {border-top:1px solid var(--line)}
+ .section {padding-block:24px}.case h3 {font-size:18px}.case-rank{font-size:16px}
+}
