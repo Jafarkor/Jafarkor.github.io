@@ -36,3 +36,11 @@
 .cv-document .record strong{font-size:14px}.cv-document .record em{max-width:120px}.cv-document .resume-entries:has(.record){gap:0}
 @media(max-width:600px){.cv-document .record{grid-template-columns:34px 1fr}.cv-document .record em{max-width:none}}
 @media print{.cv-document .record{grid-template-columns:35px 1fr auto;padding:1.4mm 0;break-inside:avoid}.cv-document .record em{grid-column:auto;max-width:none;font-size:9pt}.cv-document .record strong{font-size:10pt}.cv-document .record small{font-size:9pt}.cv-document .record time{font-size:9pt}}
+
+@media screen {
+ .cv-document{border:1px solid #d5deeb;border-radius:15px;overflow:hidden}
+ .resume-head{background:#172842;color:white;border-radius:10px;padding:20px}
+ .resume-head img{border-radius:5px}.resume-role{color:#c3d6ff}
+ .cv-document section:first-of-type .record:nth-child(-n+2) em{color:white;background:#214fc0}
+}
+@media screen and (max-width:600px){.resume-head{padding:14px}.cv-document{border-radius:0}.resume-head img{width:60px}}

@@ -92,3 +92,60 @@ body:not(.cv-page){background:#eff2f7}
 }
 
 @media(max-width:760px){.identity-inner{padding-block:0}}
+/* A portrait column and a pair of highlighted winning entries. */
+body:not(.cv-page){background:#f4f6fa;color:#172131}
+.header{background:#f4f6faf5}
+.header-inner{max-width:1132px}
+.logo{letter-spacing:-.08em}
+#main{grid-template-columns:minmax(255px,.86fr) minmax(0,2fr);gap:22px}
+#main>.identity{align-self:stretch;background:#172842;border:0;color:white}
+.identity-photo{height:clamp(210px,21vw,260px);margin:0;border-radius:0}
+.identity-photo img{object-position:center 13%}
+.identity-copy{padding:24px;animation:none}
+.identity h1{color:white;font-weight:720;letter-spacing:-.065em;font-size:clamp(38px,4.2vw,58px)}
+.profession{color:#c3d6ff;font-size:15px}
+.summary{color:#e2e8f3}
+.identity-links{border-color:#495a72}
+.identity-links .button{color:#142645;background:#fff}
+.identity-links .button:hover{background:#e2eaff}
+.identity-links>a:last-child{color:#e3eaf8}
+.result-strip{background:transparent;color:#253754;margin:18px 0 0;padding:13px 0 0;border-top:1px solid #495a72;border-radius:0}
+.result-strip div{padding:0 12px;color:#e3eaf8;gap:7px;align-items:flex-start;flex-direction:column}
+.result-strip div:first-child{padding-left:0}
+.result-strip b{font-size:27px;color:white;font-variant-numeric:tabular-nums}
+.result-strip span{font-size:12px}
+#main>#achievements{border:0;background:transparent;padding:0;overflow:visible}
+#achievements .section-heading{margin:0 0 15px}
+#achievements h2,#projects h2{font-size:clamp(25px,2.4vw,34px);line-height:1.15;letter-spacing:-.055em}
+#award-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
+#award-list .record{grid-column:1/-1;border-color:#cdd5e1;padding:13px 5px}
+#award-list .record:nth-child(-n+2){position:relative;grid-column:auto;display:flex;flex-direction:column;align-items:flex-start;gap:10px;border:0;border-radius:12px;padding:17px 19px;margin-bottom:16px;background:#214fc0;color:white}
+#award-list .record:nth-child(2){background:#dce7ff;color:#152e62}
+#award-list .record:nth-child(-n+2) time{position:absolute;top:17px;right:17px;color:inherit;font-size:12px}
+#award-list .record:nth-child(-n+2) em{order:-1;background:transparent;color:inherit;text-align:left;font-size:clamp(23px,2.4vw,34px);line-height:1.2;letter-spacing:-.055em;max-width:none;padding:0}
+#award-list .record:nth-child(-n+2) strong{font-size:17px;line-height:1.26}
+#award-list .record:nth-child(-n+2) small{color:inherit;margin-top:8px;font-size:13px;line-height:1.45}
+#award-list .record:hover{background-color:#eaf0fb}
+#award-list .record:focus-visible{outline-offset:1px}
+.other-awards{border:1px solid #cdd5e1;background:transparent;margin-top:6px}
+.project-label{color:#21489b;font-weight:700}
+.project-media{overflow:hidden;border-radius:10px;background:#f0f3f9;padding:12px}
+.project-copy .project-stack{margin-top:9px}
+.project-details .contribution{padding:0;margin:6px 0}
+#projects .project h3{letter-spacing:-.04em}
+@media(min-width:761px){#main>.section:not(#achievements){padding:30px}.identity-links{margin-top:4px}}
+@media(max-width:760px){
+ #main{padding:0 12px}
+ #main>.identity{padding:16px}
+ .identity-inner{grid-template-columns:90px minmax(0,1fr);gap:3px 14px}
+ .identity-photo{width:90px;height:118px;border-radius:6px}
+ .identity h1{font-size:clamp(27px,7vw,37px)}
+ .profession{font-size:13px}.summary{font-size:12px}
+ .identity-links{grid-row:4;padding-top:10px}.result-strip{display:none}
+ #main>#achievements{margin-block:21px}
+ #award-list{gap:0 8px}
+ #award-list .record:nth-child(-n+2){padding:12px;gap:6px;margin-bottom:10px}
+ #award-list .record:nth-child(-n+2) time{position:static;font-size:11px;order:-2;margin:0}
+ #award-list .record:nth-child(-n+2) strong{font-size:14px}
+ #award-list .record:nth-child(-n+2) small{font-size:12px}
+}
