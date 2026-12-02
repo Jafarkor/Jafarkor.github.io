@@ -1,0 +1,47 @@
+/* Portfolio cover */
+body:not(.cv-page){background:#fff;color:#152940}
+.header{background:#fffffff5;border-color:#d6e0ec}
+.header-inner,#main,footer.wrap{width:min(1120px,calc(100% - 48px));max-width:none;margin-inline:auto}
+#main{display:block;margin-top:0;padding:0}
+.cover{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(240px,.72fr);align-items:center;gap:6%;padding:36px 0 25px}
+.cover-copy{padding:10px 0}
+.cover-role{margin:0 0 15px;font-size:clamp(16px,1.6vw,21px);line-height:1.35;color:#254fb7;font-weight:720}
+.cover h1{margin:0;color:#122743;font-size:clamp(48px,5.6vw,80px);letter-spacing:-.063em;font-weight:760;line-height:1.04}
+.cover-bio{margin:18px 0 22px;max-width:45ch;font-size:clamp(15px,1.35vw,18px);line-height:1.55;color:#43556d}
+.cover-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;font-size:14px}
+.cover-actions .button{background:#234ec1;color:white;padding:11px 19px;border-radius:6px;font-size:14px}
+.cover-actions>a:not(.button){text-decoration:underline;text-underline-offset:4px;text-decoration-color:#bccadb}
+.cover-art{margin:0;background:#dce7ff;position:relative;isolation:isolate;overflow:hidden;height:clamp(270px,25vw,335px);border-radius:3px 44px 3px 3px}
+.cover-art::before{content:'';position:absolute;inset:auto -12% -50% 12%;height:140%;border:28px solid #3667dd;border-radius:50%;z-index:-1}
+.cover-art img{height:100%;width:73%;display:block;object-fit:cover;object-position:50% 15%}
+.cover-index{display:flex;align-items:stretch;gap:0;border-block:1px solid #aebdd0;background:#f4f7fc}
+.cover-index a{display:flex;gap:12px;align-items:center;padding:11px 24px;color:#213b60;font-size:14px}
+.cover-index a+a{border-left:1px solid #c8d3e2}
+.cover-index b{font-size:26px;line-height:1.1;color:#2049a7}
+.cover-index a:hover,.cover-actions a:hover{text-decoration:underline}
+#main>.section,#main>#achievements{width:100%;border:0;border-bottom:1px solid #b8c6d9;border-radius:0;padding:32px 0;margin:0;background:#fff;overflow:visible}
+#main .section-heading{margin:0 0 19px}#main h2{color:#172944;letter-spacing:-.045em;font-size:clamp(24px,2.4vw,32px)}
+#award-list{gap:0 16px}
+#award-list .record:nth-child(-n+2){display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto 1fr;gap:3px 18px;align-items:start;border-radius:0;border-top:3px solid #3864c7;background:#f0f5ff;color:#152e52;padding:16px;margin-bottom:12px}
+#award-list .record:nth-child(-n+2) time{position:static;grid-column:1;grid-row:2;color:#566984;line-height:1.4}
+#award-list .record:nth-child(-n+2) em{grid-column:1;grid-row:1;font-size:18px;color:#234fb9;line-height:1.3}
+#award-list .record:nth-child(-n+2)>span{grid-column:2;grid-row:1/3}
+#award-list .record:nth-child(-n+2) small{color:#455872;margin-top:4px}
+#award-list .record:nth-child(n+3){padding-block:10px}
+#main .other-awards,#main .more-projects,#main .education-details{border:0;background:#f2f5fa;border-radius:3px}
+#projects .project-media{background:#edf2f9;border-radius:4px}
+@media(min-width:900px){#projects .project{padding:24px 0}#main>#skills{display:grid;grid-template-columns:22% 1fr;gap:15px}#skills .education-details{grid-column:2}}
+@media(max-width:760px){
+ .header-inner,#main,footer.wrap{width:calc(100% - 32px)}
+ .cover{grid-template-columns:minmax(0,1fr) clamp(85px,26vw,165px);gap:10px 13px;padding:24px 0 18px}
+ .cover-copy{display:contents}.cover-role{grid-column:1;font-size:14px;margin:0;align-self:end}
+ .cover h1{grid-column:1;font-size:clamp(33px,7vw,50px);align-self:start}
+ .cover-art{grid-column:2;grid-row:1/3;height:auto;aspect-ratio:3/4;border-top-right-radius:22px}
+ .cover-art img{width:87%;object-position:center 20%}.cover-art::before{border-width:10px}
+ .cover-bio,.cover-actions{grid-column:1/-1}.cover-bio{margin:3px 0 2px;font-size:15px}
+ .cover-index a{flex:1;padding:10px 8px;gap:7px;font-size:12px;line-height:1.35}
+ #main>.section,#main>#achievements{padding:23px 0}
+ #award-list{display:block}
+ #award-list .record:nth-child(-n+2){padding:12px;gap:2px 12px;margin-bottom:8px;grid-template-columns:76px 1fr}
+ #award-list .record:nth-child(-n+2) em{font-size:16px}
+}
