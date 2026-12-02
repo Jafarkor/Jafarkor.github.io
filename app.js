@@ -11,12 +11,15 @@ function renderProjects(){
  document.querySelector('#other-projects').innerHTML=projects.filter(p=>!selected.includes(p)).map(p=>`<article class="extra-project">${projectBody(p,true)}</article>`).join('');
 }
 function awardMarkup(a){const c=copy[lang];return `<a class="award" href="${esc(a.url)}" target="_blank" rel="noopener" aria-label="${esc(a[lang].title+' — '+a[lang].result+' · '+(a[lang].source||c.source))}"><span class="award-year">${a.year}</span><div><h3>${esc(a[lang].title)}</h3><p>${esc(a[lang].desc)}</p></div><span class="award-result">${esc(a[lang].result)}</span><span class="award-arrow" aria-hidden="true">↗</span></a>`;}
-function caseMarkup(award) {
+function recordMarkup(award, index) {
   const entry = award[lang];
-  return `<article class="case"><div class="case-rank">${esc(entry.result)} <span> / ${award.year}</span></div>
-    <h3>${esc(entry.title)}</h3><p>${esc(entry.desc)}</p>${link(entry.source, award.url)}</article>`;
+  const url = document.body.classList.contains('cv-page') && award.url.startsWith('assets/')
+    ? new URL(award.url, 'https://jafarkor.github.io/').href : award.url;
+  return `<a class="record" href="${esc(url)}" target="_blank" rel="noopener">
+    <time>${award.year}</time><span><strong>${esc(entry.title)}</strong><small>${esc(awardSummaries[lang][index])}</small></span>
+    <em>${esc(entry.result)}</em></a>`;
 }
-function render(){const c=copy[lang];document.documentElement.lang=lang;document.title=lang==='ru'?'Джафар Корчагин — Backend-разработчик':'Jafar Korchagin — Backend developer';document.querySelectorAll('[data-t]').forEach(el=>{el.textContent=c[el.dataset.t]||el.dataset.t});document.querySelector('.portrait img')?.setAttribute('alt',c.cvTitle);const language=document.querySelector('#language');if(language){language.textContent=lang==='ru'?'EN':'RU';language.setAttribute('aria-label',lang==='ru'?'Switch language to English':'Переключить язык на русский')}const cv=document.querySelector('#cv-link');if(cv)cv.href=lang==='en'?'cv/':'cv/ru/';renderProjects();const list=document.querySelector('#award-list');if(list){list.innerHTML=awards.slice(0,2).map(caseMarkup).join('');document.querySelector('#other-awards-list').innerHTML=awards.slice(2).map(awardMarkup).join('')}const cert=document.querySelector('#certificate-list');if(cert)cert.innerHTML=certificates.map(a=>`<a class="certificate" href="${a.url}" target="_blank" rel="noopener">${esc(a[lang].title)} ↗<p>${esc(a[lang].desc)}</p></a>`).join('');if(document.body.classList.contains('cv-page'))renderCV();}
+function render(){const c=copy[lang];document.documentElement.lang=lang;document.title=lang==='ru'?'Джафар Корчагин — Backend-разработчик':'Jafar Korchagin — Backend developer';document.querySelectorAll('[data-t]').forEach(el=>{el.textContent=c[el.dataset.t]||el.dataset.t});document.querySelector('.portrait img')?.setAttribute('alt',c.cvTitle);const language=document.querySelector('#language');if(language){language.textContent=lang==='ru'?'EN':'RU';language.setAttribute('aria-label',lang==='ru'?'Switch language to English':'Переключить язык на русский')}const cv=document.querySelector('#cv-link');if(cv)cv.href=lang==='en'?'cv/':'cv/ru/';renderProjects();const list=document.querySelector('#award-list');if(list){list.innerHTML=featuredAwards.map(recordMarkup).join('');document.querySelector('#other-awards-list').innerHTML=awards.filter(award => !featuredAwards.includes(award)).map(awardMarkup).join('')}const cert=document.querySelector('#certificate-list');if(cert)cert.innerHTML=certificates.map(a=>`<a class="certificate" href="${a.url}" target="_blank" rel="noopener">${esc(a[lang].title)} ↗<p>${esc(a[lang].desc)}</p></a>`).join('');if(document.body.classList.contains('cv-page'))renderCV();}
 
 function renderCV() {
   const c = copy[lang];
@@ -32,7 +35,7 @@ function renderCV() {
     <header class="resume-head"><img src="assets/portrait.jpg" alt=""><div><p class="resume-role">${esc(c.cvRole)}</p>
     <h1>${esc(c.cvTitle)}</h1><p>${esc(c.profileSummary)}</p></div></header>
     <div class="resume-contacts"><a href="mailto:korjafar@gmail.com">korjafar@gmail.com</a><a href="https://t.me/korjafar">t.me/korjafar</a><a href="https://github.com/Jafarkor">github.com/Jafarkor</a></div>
-    <section><h2>${esc(c.caseTitle)}</h2><div class="resume-entries">${awards.slice(0,2).map(caseMarkup).join('')}</div></section>
+    <section><h2>${esc(c.caseTitle)}</h2><div class="resume-entries">${featuredAwards.map(recordMarkup).join('')}</div></section>
     <section><h2>${esc(c.workTitle)}</h2><div class="resume-entries">${experience}</div></section>
     <section><h2>${esc(c.cvSkills)}</h2><p>Python · FastAPI · SQL · aiogram · PyTorch · scikit-learn · Docker · Git · Linux · React</p></section>`;
   document.querySelector('#portfolio-back').href=lang==='en'?'/':'/ru/';}

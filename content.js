@@ -59,3 +59,11 @@ Object.assign(copy.en, {
   rankLabel: '1st place', productOne: 'Built and deployed a Telegram AI assistant. Integrated language models and streamed responses so users can read an answer as it is generated.',
   productTwo: 'Built subscriptions, payment flows and referral invitations for my own Telegram service.'
 });
+
+Object.assign(copy.ru,{wins:'Победы на хакатонах', projectCount:'Проектов в портфолио', profileSummary:'Сборная ЦУ по хакатонам. Создаю API и Telegram-сервисы.', awardsTitle:'Избранные достижения',caseTitle:'Достижения',otherAwards:'Другие соревнования'});
+Object.assign(copy.en,{wins:'Hackathon wins', projectCount:'Portfolio projects', profileSummary:'Central University hackathon team. I build APIs and Telegram services.', awardsTitle:'Selected achievements',caseTitle:'Achievements',otherAwards:'Other competitions'});
+const featuredAwards = [awards[0], awards[1], awards[2], awards[3], awards[4], awards[7]];
+const awardSummaries = {
+ ru: ['ИИ-анализ отзывов стажёров и наставников.','«Особь» узнаёт лошадей Пржевальского по фото.','Региональный этап · Московская область','Telegram-игра с AI-мастером · трек 15–18 лет','Искусственный интеллект · сезон 2022/23','Информатика · 7 класс'],
+ en: ['AI analysis of feedback from interns and mentors.','Identifying individual Przewalski’s horses from photos.','Regional round · Moscow Region','AI game master for Telegram · ages 15–18','Artificial intelligence · 2022/23 season','Computer science · grade 7']
+};

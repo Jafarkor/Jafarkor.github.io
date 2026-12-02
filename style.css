@@ -49,3 +49,46 @@
  #award-list {grid-template-columns:1fr}.case,.case+.case {padding:15px 0;border-left:0}.case+.case {border-top:1px solid var(--line)}
  .section {padding-block:24px}.case h3 {font-size:18px}.case-rank{font-size:16px}
 }
+body:not(.cv-page){background:#eff2f7}
+#main{max-width:1180px;margin:26px auto 0;padding:0 24px;display:grid;grid-template-columns:minmax(245px,.78fr) minmax(0,2fr);gap:20px;align-items:start}
+#main>.section,#main>.identity{width:100%;margin:0;border:1px solid #d5deeb;background:white;border-radius:16px;overflow:hidden}
+#main>.section{padding:26px;grid-column:2}
+#main>.identity{grid-column:1;grid-row:1/5;position:sticky;top:82px;color:var(--ink)}
+.identity-inner{width:100%;display:flex;flex-direction:column;gap:0}
+.identity-photo{align-self:stretch;height:clamp(195px,22vw,260px);min-height:0;margin:10px 10px 0;border-radius:9px;overflow:hidden}
+.identity-photo img{inset:0;object-position:50% 23%}
+.identity-copy{display:flex;flex-direction:column;padding:23px;width:100%}
+.identity h1{order:-1;color:#142941;font-weight:800;font-size:clamp(32px,3.8vw,51px);line-height:1.04;margin-bottom:12px}
+.profession{color:#254d99;margin:0;font-size:16px}
+.summary{font-size:14px;color:#42536a;line-height:1.6;margin:13px 0}
+.identity-links{border-top:1px solid #d8e0ec;padding-top:16px;gap:10px;justify-content:space-between}
+.identity-links .button{background:#244fc1;color:white;padding:8px 13px;min-height:38px;border-radius:6px}
+.identity-links>a:last-child{font-size:12px}
+.result-strip{display:grid;grid-template-columns:repeat(2,1fr);background:#193965;color:white;border-radius:10px;padding:17px 0;margin:0 0 23px}
+.result-strip div{padding:0 24px;display:flex;gap:12px;align-items:center}
+.result-strip div+div{border-left:1px solid #59749a}
+.result-strip b{font-size:36px;line-height:1;letter-spacing:-.06em}.result-strip span{font-size:14px;line-height:1.35}
+#award-list{display:block;border:0}
+.record{display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:12px;align-items:center;border-top:1px solid #dbe1ec;padding:13px 0}
+.record time{font:12px/1.5 monospace;color:#566884}
+.record strong,.record small{display:block}.record strong{font-size:16px;line-height:1.4}.record small{font-size:13px;color:#52637b;line-height:1.45;margin-top:3px}
+.record em{font-size:12px;font-style:normal;font-weight:700;color:#254778;background:#edf2fa;padding:4px 8px;border-radius:5px;text-align:center;max-width:145px}
+.record:nth-child(-n+2) em{background:#dce7ff;color:#163d93}
+.record:hover strong{text-decoration:underline;text-underline-offset:3px}
+.other-awards,.education-details,.more-projects{border:0;border-radius:7px}.project,.project:first-child{grid-template-columns:1fr;gap:15px}.project-media{max-width:550px}.project-media video,.project-media img{width:100%}
+.section-heading h2{font-size:26px;letter-spacing:-.045em}.contact-links,.skills-grid{gap:15px}
+@media(min-width:761px){#main>.identity{grid-row:1/2}.section-heading{margin-bottom:14px}}
+@media(max-width:760px){#main{display:block;padding:0 14px;margin:14px auto}#main>.section,#main>.identity{position:static;margin-bottom:12px;padding:17px;border-radius:12px}
+.identity-inner{display:grid;grid-template-columns:88px 1fr;gap:4px 15px}.identity-copy{display:contents}.identity-photo{width:88px;height:110px;margin:0;grid-row:1/4;grid-column:1}
+.identity h1{grid-row:1;grid-column:2;align-self:end;font-size:30px;margin:0}.profession{grid-row:2;grid-column:2;font-size:14px}.summary{grid-column:2;grid-row:3;font-size:12px;margin:0}.identity-links{margin-top:8px;grid-column:1/-1}
+.result-strip{padding:13px 0;margin-bottom:17px}.result-strip div{padding:0 12px;gap:8px}.result-strip b{font-size:29px}.result-strip span{font-size:12px}
+.record{gap:3px 8px;grid-template-columns:32px 1fr;padding:12px 0}.record em{grid-column:2;width:fit-content;max-width:none}.record time{align-self:start;margin-top:2px}.record strong{font-size:15px}.record small{font-size:13px}
+}
+
+@media(min-width:761px){
+ #main>.identity{position:static}
+ #main>#projects,#main>#skills,#main>#contact{grid-column:1/-1}
+ #projects .project:not(.text-only){grid-template-columns:1fr 1fr;gap:40px}
+}
+
+@media(max-width:760px){.identity-inner{padding-block:0}}

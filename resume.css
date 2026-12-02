@@ -31,3 +31,8 @@
  .resume-head img{width:19mm;height:25mm}.resume-head h1{font-size:26pt}.resume-contacts{margin:4mm 0;padding:2mm 0}
  .cv-document .case>a,.cv-document .case-rank{font-size:9pt}
 }
+
+.cv-document .record{grid-template-columns:36px minmax(0,1fr) auto;padding:7px 0;gap:8px}
+.cv-document .record strong{font-size:14px}.cv-document .record em{max-width:120px}.cv-document .resume-entries:has(.record){gap:0}
+@media(max-width:600px){.cv-document .record{grid-template-columns:34px 1fr}.cv-document .record em{max-width:none}}
+@media print{.cv-document .record{grid-template-columns:35px 1fr auto;padding:1.4mm 0;break-inside:avoid}.cv-document .record em{grid-column:auto;max-width:none;font-size:9pt}.cv-document .record strong{font-size:10pt}.cv-document .record small{font-size:9pt}.cv-document .record time{font-size:9pt}}
