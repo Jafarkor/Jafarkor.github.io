@@ -4,4 +4,6 @@
 
 PDF: https://jafarkor.github.io/cv.pdf
 
-Страница собирается генератором, вручную её не правим. Шрифт Manrope, лицензия SIL OFL 1.1.
+In English: https://jafarkor.github.io/en/ and https://jafarkor.github.io/en/cv.pdf
+
+Страница собирается генератором, вручную её не правим. Шрифты Golos и Montserrat, лицензия SIL OFL 1.1.
