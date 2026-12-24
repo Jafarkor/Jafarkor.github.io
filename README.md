@@ -1,9 +1,7 @@
-# Jafar Korchagin
+# Джафар Корчагин
 
-Personal portfolio and CV.
+Сайт-резюме: https://jafarkor.github.io/
 
-https://jafarkor.github.io/
+PDF: https://jafarkor.github.io/cv.pdf
 
-English CV: https://jafarkor.github.io/cv/
-
-Static HTML, CSS and JavaScript. Manrope font licensed under OFL; license in assets/fonts/OFL.txt.
+Страница собирается генератором, вручную её не правим. Шрифт Manrope, лицензия SIL OFL 1.1.
